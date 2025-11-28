@@ -1,0 +1,610 @@
+{\rtf1\ansi\ansicpg1251\cocoartf2867
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="ru">\
+<head>\
+  <meta charset="UTF-8">\
+  <title>\uc0\u1054 \u1094 \u1077 \u1085 \u1082 \u1072  \u1084 \u1091 \u1079 \u1099 \u1082 \u1080  \'97 \u1056 \u1080 \u1089 \u1072 -\u1089 \u1090 \u1072 \u1081 \u1083 </title>\
+  <meta name="viewport" content="width=device-width, initial-scale=1">\
+  <style>\
+    * \{\
+      box-sizing: border-box;\
+      margin: 0;\
+      padding: 0;\
+    \}\
+\
+    body \{\
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;\
+      background: #0b1020;\
+      color: #f5f5f5;\
+      min-height: 100vh;\
+      display: flex;\
+      justify-content: center;\
+      padding: 24px;\
+    \}\
+\
+    .app \{\
+      max-width: 1100px;\
+      width: 100%;\
+    \}\
+\
+    header \{\
+      margin-bottom: 24px;\
+    \}\
+\
+    header h1 \{\
+      font-size: 28px;\
+      font-weight: 700;\
+      margin-bottom: 4px;\
+    \}\
+\
+    header p \{\
+      font-size: 14px;\
+      color: #a0a0b8;\
+    \}\
+\
+    .layout \{\
+      display: grid;\
+      grid-template-columns: minmax(0, 400px) minmax(0, 1fr);\
+      gap: 24px;\
+    \}\
+\
+    @media (max-width: 900px) \{\
+      .layout \{\
+        grid-template-columns: 1fr;\
+      \}\
+    \}\
+\
+    .card \{\
+      background: radial-gradient(circle at top left, #222845, #111527);\
+      border-radius: 16px;\
+      padding: 18px 20px;\
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.6);\
+      border: 1px solid rgba(255,255,255,0.04);\
+    \}\
+\
+    .card-title \{\
+      font-size: 16px;\
+      font-weight: 600;\
+      margin-bottom: 12px;\
+    \}\
+\
+    .form-row \{\
+      margin-bottom: 12px;\
+    \}\
+\
+    .form-row label \{\
+      display: block;\
+      font-size: 13px;\
+      margin-bottom: 4px;\
+      color: #c0c0da;\
+    \}\
+\
+    .form-row input[type="text"],\
+    .form-row input[type="number"],\
+    .form-row select \{\
+      width: 100%;\
+      padding: 7px 9px;\
+      border-radius: 8px;\
+      border: 1px solid #2b304a;\
+      background: #050816;\
+      color: #f5f5f5;\
+      font-size: 14px;\
+    \}\
+\
+    .form-row input[type="file"] \{\
+      font-size: 13px;\
+    \}\
+\
+    .range-row \{\
+      margin-bottom: 8px;\
+    \}\
+\
+    .range-header \{\
+      display: flex;\
+      justify-content: space-between;\
+      font-size: 13px;\
+      margin-bottom: 2px;\
+      color: #c0c0da;\
+    \}\
+\
+    .range-header span.value \{\
+      color: #ffffff;\
+      font-variant-numeric: tabular-nums;\
+    \}\
+\
+    input[type="range"] \{\
+      width: 100%;\
+    \}\
+\
+    .preview-score \{\
+      margin-top: 10px;\
+      padding: 8px 10px;\
+      border-radius: 10px;\
+      background: rgba(255,255,255,0.03);\
+      font-size: 13px;\
+      display: flex;\
+      justify-content: space-between;\
+      align-items: center;\
+    \}\
+\
+    .preview-score strong \{\
+      font-size: 15px;\
+    \}\
+\
+    .btn-primary \{\
+      margin-top: 14px;\
+      width: 100%;\
+      padding: 9px 12px;\
+      border-radius: 999px;\
+      border: none;\
+      background: linear-gradient(135deg, #ff8a3c, #ff2b70);\
+      color: #fff;\
+      font-weight: 600;\
+      font-size: 14px;\
+      cursor: pointer;\
+      transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.08s ease;\
+      box-shadow: 0 10px 30px rgba(255, 80, 140, 0.5);\
+    \}\
+\
+    .btn-primary:hover \{\
+      transform: translateY(-1px);\
+      filter: brightness(1.05);\
+      box-shadow: 0 16px 40px rgba(255, 80, 140, 0.6);\
+    \}\
+\
+    .btn-primary:active \{\
+      transform: translateY(0);\
+      box-shadow: 0 8px 20px rgba(255, 80, 140, 0.4);\
+    \}\
+\
+    .list-header \{\
+      display: flex;\
+      justify-content: space-between;\
+      align-items: baseline;\
+      margin-bottom: 10px;\
+    \}\
+\
+    .list-header h2 \{\
+      font-size: 18px;\
+    \}\
+\
+    .list-header span \{\
+      font-size: 13px;\
+      color: #a0a0b8;\
+    \}\
+\
+    .items \{\
+      display: grid;\
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));\
+      gap: 14px;\
+    \}\
+\
+    .item-card \{\
+      background: #090d1c;\
+      border-radius: 14px;\
+      padding: 10px;\
+      border: 1px solid rgba(255,255,255,0.04);\
+      display: flex;\
+      gap: 10px;\
+    \}\
+\
+    .cover \{\
+      width: 72px;\
+      height: 72px;\
+      border-radius: 12px;\
+      overflow: hidden;\
+      flex-shrink: 0;\
+      background: radial-gradient(circle at top left, #42445a, #171926);\
+      display: flex;\
+      align-items: center;\
+      justify-content: center;\
+      font-size: 11px;\
+      text-align: center;\
+      color: #c0c0da;\
+      padding: 6px;\
+    \}\
+\
+    .cover img \{\
+      width: 100%;\
+      height: 100%;\
+      object-fit: cover;\
+      display: block;\
+    \}\
+\
+    .item-main \{\
+      flex: 1;\
+      display: flex;\
+      flex-direction: column;\
+      gap: 4px;\
+    \}\
+\
+    .item-title \{\
+      font-size: 14px;\
+      font-weight: 600;\
+      line-height: 1.2;\
+    \}\
+\
+    .item-meta \{\
+      font-size: 12px;\
+      color: #a0a0b8;\
+    \}\
+\
+    .score-badge \{\
+      align-self: flex-start;\
+      padding: 4px 8px;\
+      border-radius: 999px;\
+      background: rgba(255,255,255,0.04);\
+      font-size: 12px;\
+      font-variant-numeric: tabular-nums;\
+    \}\
+\
+    .score-detail \{\
+      font-size: 11px;\
+      color: #b0b0cc;\
+    \}\
+\
+    .score-detail span \{\
+      margin-right: 6px;\
+    \}\
+\
+    .empty-state \{\
+      font-size: 13px;\
+      color: #7c7c9a;\
+      padding: 12px;\
+      border-radius: 10px;\
+      border: 1px dashed rgba(255,255,255,0.1);\
+      background: rgba(0,0,0,0.2);\
+    \}\
+\
+    footer \{\
+      margin-top: 22px;\
+      font-size: 12px;\
+      color: #777799;\
+      line-height: 1.4;\
+    \}\
+\
+    footer code \{\
+      background: rgba(0,0,0,0.5);\
+      padding: 2px 4px;\
+      border-radius: 4px;\
+      font-size: 11px;\
+    \}\
+  </style>\
+</head>\
+<body>\
+<div class="app">\
+  <header>\
+    <h1>\uc0\u1056 \u1077 \u1081 \u1090 \u1080 \u1085 \u1075  \u1090 \u1088 \u1077 \u1082 \u1086 \u1074  \u1080  \u1072 \u1083 \u1100 \u1073 \u1086 \u1084 \u1086 \u1074 </h1>\
+    <p>\uc0\u1061 \u1072 \u1088 \u1080 \u1079 \u1084 \u1072 , \u1090 \u1077 \u1093 \u1085 \u1080 \u1082 \u1072 , \u1088 \u1077 \u1072 \u1083 \u1080 \u1079 \u1072 \u1094 \u1080 \u1103  \u1089 \u1090 \u1080 \u1083 \u1103 , \u1094 \u1077 \u1083 \u1086 \u1089 \u1090 \u1085 \u1086 \u1089 \u1090 \u1100  + \u1075 \u1083 \u1072 \u1074 \u1085 \u1099 \u1081  \u1084 \u1085 \u1086 \u1078 \u1080 \u1090 \u1077 \u1083 \u1100 . \u1042 \u1089 \u1105  \u1074  \u1086 \u1076 \u1085 \u1086 \u1081  \u1096 \u1082 \u1072 \u1083 \u1077  \u1076 \u1086  100.</p>\
+  </header>\
+\
+  <div class="layout">\
+    <!-- \uc0\u1060 \u1086 \u1088 \u1084 \u1072  -->\
+    <section class="card">\
+      <div class="card-title">\uc0\u1044 \u1086 \u1073 \u1072 \u1074 \u1080 \u1090 \u1100  \u1090 \u1088 \u1077 \u1082  \u1080 \u1083 \u1080  \u1072 \u1083 \u1100 \u1073 \u1086 \u1084 </div>\
+\
+      <div class="form-row">\
+        <label for="itemType">\uc0\u1058 \u1080 \u1087 </label>\
+        <select id="itemType">\
+          <option value="track">\uc0\u1058 \u1088 \u1077 \u1082 </option>\
+          <option value="album">\uc0\u1040 \u1083 \u1100 \u1073 \u1086 \u1084 </option>\
+        </select>\
+      </div>\
+\
+      <div class="form-row">\
+        <label for="artist">\uc0\u1048 \u1089 \u1087 \u1086 \u1083 \u1085 \u1080 \u1090 \u1077 \u1083 \u1100 </label>\
+        <input type="text" id="artist" placeholder="\uc0\u1053 \u1072 \u1087 \u1088 \u1080 \u1084 \u1077 \u1088 , Kanye West">\
+      </div>\
+\
+      <div class="form-row">\
+        <label for="title">\uc0\u1053 \u1072 \u1079 \u1074 \u1072 \u1085 \u1080 \u1077 </label>\
+        <input type="text" id="title" placeholder="\uc0\u1053 \u1072 \u1087 \u1088 \u1080 \u1084 \u1077 \u1088 , Runaway">\
+      </div>\
+\
+      <div class="form-row">\
+        <label for="year">\uc0\u1043 \u1086 \u1076  (\u1085 \u1077 \u1086 \u1073 \u1103 \u1079 \u1072 \u1090 \u1077 \u1083 \u1100 \u1085 \u1086 )</label>\
+        <input type="number" id="year" placeholder="2010" min="1900" max="2100">\
+      </div>\
+\
+      <div class="form-row">\
+        <label for="coverInput">\uc0\u1054 \u1073 \u1083 \u1086 \u1078 \u1082 \u1072  (jpg/png, \u1085 \u1077 \u1086 \u1073 \u1103 \u1079 \u1072 \u1090 \u1077 \u1083 \u1100 \u1085 \u1086 )</label>\
+        <input type="file" id="coverInput" accept="image/*">\
+      </div>\
+\
+      <!-- \uc0\u1057 \u1083 \u1072 \u1081 \u1076 \u1077 \u1088 \u1099  1\'9616 -->\
+      <div class="range-row">\
+        <div class="range-header">\
+          <span>\uc0\u1061 \u1072 \u1088 \u1080 \u1079 \u1084 \u1072 </span>\
+          <span class="value" id="charismaValue">8</span>\
+        </div>\
+        <input type="range" id="charisma" min="1" max="16" value="8">\
+      </div>\
+\
+      <div class="range-row">\
+        <div class="range-header">\
+          <span>\uc0\u1058 \u1077 \u1093 \u1085 \u1080 \u1082 \u1072 </span>\
+          <span class="value" id="techniqueValue">8</span>\
+        </div>\
+        <input type="range" id="technique" min="1" max="16" value="8">\
+      </div>\
+\
+      <div class="range-row">\
+        <div class="range-header">\
+          <span>\uc0\u1056 \u1077 \u1072 \u1083 \u1080 \u1079 \u1072 \u1094 \u1080 \u1103  \u1089 \u1090 \u1080 \u1083 \u1103 </span>\
+          <span class="value" id="styleValue">8</span>\
+        </div>\
+        <input type="range" id="style" min="1" max="16" value="8">\
+      </div>\
+\
+      <div class="range-row">\
+        <div class="range-header">\
+          <span>\uc0\u1062 \u1077 \u1083 \u1086 \u1089 \u1090 \u1085 \u1086 \u1089 \u1090 \u1100 </span>\
+          <span class="value" id="integrityValue">8</span>\
+        </div>\
+        <input type="range" id="integrity" min="1" max="16" value="8">\
+      </div>\
+\
+      <!-- \uc0\u1043 \u1083 \u1072 \u1074 \u1085 \u1099 \u1081  \u1084 \u1085 \u1086 \u1078 \u1080 \u1090 \u1077 \u1083 \u1100  1\'965 -->\
+      <div class="range-row" style="margin-top: 8px;">\
+        <div class="range-header">\
+          <span>\uc0\u1043 \u1083 \u1072 \u1074 \u1085 \u1099 \u1081  \u1084 \u1085 \u1086 \u1078 \u1080 \u1090 \u1077 \u1083 \u1100 </span>\
+          <span class="value" id="multiplierValue">3</span>\
+        </div>\
+        <input type="range" id="multiplier" min="1" max="5" step="1" value="3">\
+      </div>\
+\
+      <div class="preview-score">\
+        <div>\
+          <div style="font-size: 12px; color:#a0a0b8;">\uc0\u1055 \u1088 \u1077 \u1076 \u1074 \u1072 \u1088 \u1080 \u1090 \u1077 \u1083 \u1100 \u1085 \u1099 \u1081  \u1080 \u1090 \u1086 \u1075 </div>\
+          <strong id="previewFinal">75 / 100</strong>\
+        </div>\
+        <div class="score-detail" id="previewDetail"></div>\
+      </div>\
+\
+      <button class="btn-primary" id="addBtn">\uc0\u1044 \u1086 \u1073 \u1072 \u1074 \u1080 \u1090 \u1100  \u1074  \u1089 \u1087 \u1080 \u1089 \u1086 \u1082 </button>\
+    </section>\
+\
+    <!-- \uc0\u1057 \u1087 \u1080 \u1089 \u1086 \u1082  \u1086 \u1094 \u1077 \u1085 \u1086 \u1082  -->\
+    <section class="card">\
+      <div class="list-header">\
+        <h2>\uc0\u1054 \u1094 \u1077 \u1085 \u1105 \u1085 \u1085 \u1099 \u1077  \u1088 \u1072 \u1073 \u1086 \u1090 \u1099 </h2>\
+        <span id="itemsCount">0 \uc0\u1079 \u1072 \u1087 \u1080 \u1089 \u1077 \u1081 </span>\
+      </div>\
+      <div id="itemsContainer">\
+        <div class="empty-state">\
+          \uc0\u1055 \u1086 \u1082 \u1072  \u1079 \u1076 \u1077 \u1089 \u1100  \u1087 \u1091 \u1089 \u1090 \u1086 . \u1044 \u1086 \u1073 \u1072 \u1074 \u1100  \u1087 \u1077 \u1088 \u1074 \u1099 \u1081  \u1090 \u1088 \u1077 \u1082  \u1080 \u1083 \u1080  \u1072 \u1083 \u1100 \u1073 \u1086 \u1084  \u1089 \u1083 \u1077 \u1074 \u1072 .\
+        </div>\
+      </div>\
+    </section>\
+  </div>\
+\
+  <footer>\
+    \uc0\u1069 \u1090 \u1086 \u1090  \u1089 \u1072 \u1081 \u1090  \u1087 \u1086 \u1083 \u1085 \u1086 \u1089 \u1090 \u1100 \u1102  \u1089 \u1090 \u1072 \u1090 \u1080 \u1095 \u1077 \u1089 \u1082 \u1080 \u1081 : \u1076 \u1086 \u1089 \u1090 \u1072 \u1090 \u1086 \u1095 \u1085 \u1086  \u1086 \u1076 \u1085 \u1086 \u1075 \u1086  \u1092 \u1072 \u1081 \u1083 \u1072  <code>index.html</code>, \u1077 \u1075 \u1086  \u1084 \u1086 \u1078 \u1085 \u1086 \
+    \uc0\u1074 \u1099 \u1083 \u1086 \u1078 \u1080 \u1090 \u1100  \u1085 \u1072  GitHub Pages \u1073 \u1077 \u1079  \u1089 \u1077 \u1088 \u1074 \u1077 \u1088 \u1072  \u1080  \u1073 \u1072 \u1079  \u1076 \u1072 \u1085 \u1085 \u1099 \u1093 . \u1044 \u1072 \u1085 \u1085 \u1099 \u1077  \u1089 \u1086 \u1093 \u1088 \u1072 \u1085 \u1103 \u1102 \u1090 \u1089 \u1103  \u1074  <code>localStorage</code>\
+    \uc0\u1073 \u1088 \u1072 \u1091 \u1079 \u1077 \u1088 \u1072  \u1080  \u1073 \u1091 \u1076 \u1091 \u1090  \u1076 \u1086 \u1089 \u1090 \u1091 \u1087 \u1085 \u1099  \u1087 \u1088 \u1080  \u1089 \u1083 \u1077 \u1076 \u1091 \u1102 \u1097 \u1077 \u1084  \u1079 \u1072 \u1093 \u1086 \u1076 \u1077  \u1089  \u1101 \u1090 \u1086 \u1075 \u1086  \u1091 \u1089 \u1090 \u1088 \u1086 \u1081 \u1089 \u1090 \u1074 \u1072 .\
+  </footer>\
+</div>\
+\
+<script>\
+  // \uc0\u1069 \u1083 \u1077 \u1084 \u1077 \u1085 \u1090 \u1099  \u1092 \u1086 \u1088 \u1084 \u1099 \
+  const charismaInput   = document.getElementById('charisma');\
+  const techniqueInput  = document.getElementById('technique');\
+  const styleInput      = document.getElementById('style');\
+  const integrityInput  = document.getElementById('integrity');\
+  const multiplierInput = document.getElementById('multiplier');\
+\
+  const charismaValue   = document.getElementById('charismaValue');\
+  const techniqueValue  = document.getElementById('techniqueValue');\
+  const styleValue      = document.getElementById('styleValue');\
+  const integrityValue  = document.getElementById('integrityValue');\
+  const multiplierValue = document.getElementById('multiplierValue');\
+\
+  const previewFinal  = document.getElementById('previewFinal');\
+  const previewDetail = document.getElementById('previewDetail');\
+\
+  const addBtn        = document.getElementById('addBtn');\
+  const itemsContainer = document.getElementById('itemsContainer');\
+  const itemsCount     = document.getElementById('itemsCount');\
+\
+  const itemTypeInput = document.getElementById('itemType');\
+  const artistInput   = document.getElementById('artist');\
+  const titleInput    = document.getElementById('title');\
+  const yearInput     = document.getElementById('year');\
+  const coverInput    = document.getElementById('coverInput');\
+\
+  let items = [];\
+\
+  function calculateScore(charisma, technique, style, integrity, multiplier) \{\
+    const base = charisma + technique + style + integrity; // 4..64\
+    const raw = base * multiplier;                         // 4..320\
+    const normalized = Math.round(raw / 320 * 100);        // 1..100\
+    return \{ base, raw, normalized \};\
+  \}\
+\
+  function updatePreview() \{\
+    const charisma   = Number(charismaInput.value);\
+    const technique  = Number(techniqueInput.value);\
+    const style      = Number(styleInput.value);\
+    const integrity  = Number(integrityInput.value);\
+    const multiplier = Number(multiplierInput.value);\
+\
+    charismaValue.textContent   = charisma;\
+    techniqueValue.textContent  = technique;\
+    styleValue.textContent      = style;\
+    integrityValue.textContent  = integrity;\
+    multiplierValue.textContent = multiplier;\
+\
+    const \{ base, raw, normalized \} = calculateScore(\
+      charisma, technique, style, integrity, multiplier\
+    );\
+\
+    previewFinal.textContent = normalized + ' / 100';\
+    previewDetail.innerHTML =\
+      '<span>\uc0\u1057 \u1091 \u1084 \u1084 \u1072  4 \u1096 \u1082 \u1072 \u1083 : ' + base + '</span>' +\
+      '<span>\'d7 \uc0\u1084 \u1085 \u1086 \u1078 \u1080 \u1090 \u1077 \u1083 \u1100 : ' + multiplier + '</span>';\
+  \}\
+\
+  ['input', 'change'].forEach(evt => \{\
+    charismaInput.addEventListener(evt, updatePreview);\
+    techniqueInput.addEventListener(evt, updatePreview);\
+    styleInput.addEventListener(evt, updatePreview);\
+    integrityInput.addEventListener(evt, updatePreview);\
+    multiplierInput.addEventListener(evt, updatePreview);\
+  \});\
+\
+  function renderItems() \{\
+    itemsCount.textContent = items.length + (items.length === 1 ? ' \uc0\u1079 \u1072 \u1087 \u1080 \u1089 \u1100 ' : ' \u1079 \u1072 \u1087 \u1080 \u1089 \u1077 \u1081 ');\
+\
+    if (!items.length) \{\
+      itemsContainer.innerHTML =\
+        '<div class="empty-state">\uc0\u1055 \u1086 \u1082 \u1072  \u1079 \u1076 \u1077 \u1089 \u1100  \u1087 \u1091 \u1089 \u1090 \u1086 . \u1044 \u1086 \u1073 \u1072 \u1074 \u1100  \u1087 \u1077 \u1088 \u1074 \u1099 \u1081  \u1090 \u1088 \u1077 \u1082  \u1080 \u1083 \u1080  \u1072 \u1083 \u1100 \u1073 \u1086 \u1084  \u1089 \u1083 \u1077 \u1074 \u1072 .</div>';\
+      return;\
+    \}\
+\
+    // \uc0\u1089 \u1086 \u1088 \u1090 \u1080 \u1088 \u1091 \u1077 \u1084  \u1087 \u1086  \u1080 \u1090 \u1086 \u1075 \u1086 \u1074 \u1086 \u1084 \u1091  \u1073 \u1072 \u1083 \u1083 \u1091  \u1087 \u1086  \u1091 \u1073 \u1099 \u1074 \u1072 \u1085 \u1080 \u1102 \
+    const sorted = [...items].sort((a, b) => b.score.normalized - a.score.normalized);\
+\
+    const html = sorted.map(item => \{\
+      const typeLabel = item.type === 'album' ? '\uc0\u1040 \u1083 \u1100 \u1073 \u1086 \u1084 ' : '\u1058 \u1088 \u1077 \u1082 ';\
+      const yearText = item.year ? ' \'b7 ' + item.year : '';\
+      const base = item.score.base;\
+      const mult = item.multiplier;\
+      const norm = item.score.normalized;\
+\
+      const coverHtml = item.coverDataUrl\
+        ? '<img src="' + item.coverDataUrl + '" alt="cover">'\
+        : '<div class="cover">\uc0\u1053 \u1077 \u1090  \u1086 \u1073 \u1083 \u1086 \u1078 \u1082 \u1080 </div>';\
+\
+      return `\
+        <article class="item-card">\
+          <div class="cover">\
+            $\{item.coverDataUrl ? '<img src="' + item.coverDataUrl + '" alt="cover">' : '\uc0\u1053 \u1077 \u1090  \u1086 \u1073 \u1083 \u1086 \u1078 \u1082 \u1080 '\}\
+          </div>\
+          <div class="item-main">\
+            <div class="item-title">$\{escapeHtml(item.title)\}</div>\
+            <div class="item-meta">\
+              $\{escapeHtml(item.artist || '\uc0\u1053 \u1077 \u1080 \u1079 \u1074 \u1077 \u1089 \u1090 \u1085 \u1099 \u1081  \u1080 \u1089 \u1087 \u1086 \u1083 \u1085 \u1080 \u1090 \u1077 \u1083 \u1100 ')\} \'b7 $\{typeLabel\}$\{yearText\}\
+            </div>\
+            <div class="score-badge">\
+              $\{norm\} / 100\
+            </div>\
+            <div class="score-detail">\
+              <span>\uc0\u1061 : $\{item.charisma\}</span>\
+              <span>\uc0\u1058 : $\{item.technique\}</span>\
+              <span>\uc0\u1056 \u1057 : $\{item.style\}</span>\
+              <span>\uc0\u1062 : $\{item.integrity\}</span>\
+              <span>\'d7$\{mult\}</span>\
+            </div>\
+          </div>\
+        </article>\
+      `;\
+    \}).join('');\
+\
+    itemsContainer.innerHTML = '<div class="items">' + html + '</div>';\
+  \}\
+\
+  function escapeHtml(str) \{\
+    if (typeof str !== 'string') return '';\
+    return str\
+      .replace(/&/g, '&amp;')\
+      .replace(/</g, '&lt;')\
+      .replace(/>/g, '&gt;')\
+      .replace(/"/g, '&quot;')\
+      .replace(/'/g, '&#039;');\
+  \}\
+\
+  function saveToStorage() \{\
+    try \{\
+      localStorage.setItem('musicRatings_v1', JSON.stringify(items));\
+    \} catch (e) \{\
+      // ignore\
+    \}\
+  \}\
+\
+  function loadFromStorage() \{\
+    try \{\
+      const raw = localStorage.getItem('musicRatings_v1');\
+      if (!raw) return;\
+      const parsed = JSON.parse(raw);\
+      if (Array.isArray(parsed)) \{\
+        items = parsed;\
+      \}\
+    \} catch (e) \{\
+      items = [];\
+    \}\
+  \}\
+\
+  addBtn.addEventListener('click', () => \{\
+    const type = itemTypeInput.value;\
+    const artist = artistInput.value.trim();\
+    const title = titleInput.value.trim();\
+    const year = yearInput.value ? Number(yearInput.value) : null;\
+\
+    if (!title) \{\
+      alert('\uc0\u1053 \u1091 \u1078 \u1085 \u1086  \u1093 \u1086 \u1090 \u1103  \u1073 \u1099  \u1091 \u1082 \u1072 \u1079 \u1072 \u1090 \u1100  \u1085 \u1072 \u1079 \u1074 \u1072 \u1085 \u1080 \u1077  \u1090 \u1088 \u1077 \u1082 \u1072 /\u1072 \u1083 \u1100 \u1073 \u1086 \u1084 \u1072 .');\
+      return;\
+    \}\
+\
+    const charisma   = Number(charismaInput.value);\
+    const technique  = Number(techniqueInput.value);\
+    const style      = Number(styleInput.value);\
+    const integrity  = Number(integrityInput.value);\
+    const multiplier = Number(multiplierInput.value);\
+\
+    const file = coverInput.files[0];\
+\
+    const addItemWithCover = (coverDataUrl) => \{\
+      const score = calculateScore(charisma, technique, style, integrity, multiplier);\
+\
+      const item = \{\
+        id: Date.now(),\
+        type,\
+        artist,\
+        title,\
+        year,\
+        charisma,\
+        technique,\
+        style,\
+        integrity,\
+        multiplier,\
+        coverDataUrl: coverDataUrl || null,\
+        score\
+      \};\
+\
+      items.push(item);\
+      saveToStorage();\
+      renderItems();\
+\
+      // \uc0\u1085 \u1077 \u1084 \u1085 \u1086 \u1075 \u1086  \u1089 \u1073 \u1088 \u1086 \u1089 \u1080 \u1084  \u1092 \u1086 \u1088 \u1084 \u1091 , \u1085 \u1086  \u1089 \u1083 \u1072 \u1081 \u1076 \u1077 \u1088 \u1099  \u1086 \u1089 \u1090 \u1072 \u1074 \u1080 \u1084  \u1082 \u1072 \u1082  \u1077 \u1089 \u1090 \u1100 :\
+      // \uc0\u1084 \u1086 \u1078 \u1085 \u1086  \u1089 \u1087 \u1072 \u1084 \u1080 \u1090 \u1100  \u1076 \u1086 \u1073 \u1072 \u1074 \u1083 \u1077 \u1085 \u1080 \u1077  \u1089  \u1088 \u1072 \u1079 \u1085 \u1099 \u1084 \u1080  \u1090 \u1088 \u1077 \u1082 \u1072 \u1084 \u1080  \u1089  \u1086 \u1076 \u1080 \u1085 \u1072 \u1082 \u1086 \u1074 \u1099 \u1084 \u1080  \u1085 \u1072 \u1089 \u1090 \u1088 \u1086 \u1081 \u1082 \u1072 \u1084 \u1080 \
+      titleInput.value = '';\
+      // artistInput.value = '';\
+      // yearInput.value = '';\
+      coverInput.value = '';\
+    \};\
+\
+    if (file) \{\
+      const reader = new FileReader();\
+      reader.onload = (e) => \{\
+        addItemWithCover(e.target.result);\
+      \};\
+      reader.readAsDataURL(file);\
+    \} else \{\
+      addItemWithCover(null);\
+    \}\
+  \});\
+\
+  // \uc0\u1048 \u1085 \u1080 \u1094 \u1080 \u1072 \u1083 \u1080 \u1079 \u1072 \u1094 \u1080 \u1103 \
+  loadFromStorage();\
+  updatePreview();\
+  renderItems();\
+</script>\
+</body>\
+</html>\
+}
